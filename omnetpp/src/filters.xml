@@ -1,0 +1,12 @@
+<filters>
+    <experiment id="default">
+        <!-- Class 0: Voice (H1 -> any, destPort 1000) -->
+        <filter srcAddress="H1" destPort="1000" gate="0" />
+        <!-- Class 1: Video (H1 -> any, destPort 2000) -->
+        <filter srcAddress="H1" destPort="2000" gate="1" />
+        <!-- Class 2: Web (H1 -> any, destPort 3000) -->
+        <filter srcAddress="H1" destPort="3000" gate="2" />
+        <!-- Default: any other traffic (e.g., from H1) to class 0 -->
+        <filter srcAddress="H1" gate="0"/>
+    </experiment>
+</filters>

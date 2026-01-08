@@ -1,0 +1,21 @@
+# OMNeT++ outputs
+*.vec
+*.sca
+*.vci
+results/
+
+# Build artifacts
+*.exe
+*.o
+*.obj
+
+# IDE metadata
+.cproject
+.project
+.opp*
+.qtenvrc
+
+# Logs / OS noise
+*.log
+Thumbs.db
+.DS_Store
